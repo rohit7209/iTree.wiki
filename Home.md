@@ -34,6 +34,7 @@ basic tree without node values
 **content**
 
 customize node labels:
+
 `content: {`
         `template: `<div style="width:80px; height:80px; background:grey; border-radius:85px"><img src="{{img}}" style="width:100%"/></div>`,`
         `defaultValues: {`
