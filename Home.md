@@ -4,16 +4,18 @@
 `<script src="iTree.min.js"></script>`
 
 ## Usage:
-### setup:
+### basic:
 > // tree json <br/>
 > `var treeJSON = {};` <br/>
 >
 > `container = document.getElementById('container');` <br/>
 >
 > // creating tree <br/>
-> `var tree = new iTree(container1)` <br/>
+> `var tree = new iTree(container1);` <br/>
 >
 > // drawing tree in the container <br/>
 > `tree.draw({}, false);` <br/>
 
+**short hand**
+> `new iTree(document.getElementById('container')).draw({}, false)`
 
