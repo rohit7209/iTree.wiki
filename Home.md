@@ -5,7 +5,7 @@
 
 ## Usage:
 ### setup:
-> // tree json
+> // tree json<br/>
 > `var treeJSON = {};`
 > 
 > `container = document.getElementById('container');`
