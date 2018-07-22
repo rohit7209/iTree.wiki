@@ -5,12 +5,13 @@
 
 ## Usage:
 ### setup:
+> // tree json
 > `var treeJSON = {};`
->
+> 
 > `container = document.getElementById('container');`
->
+> // creating tree
 > `var tree = new iTree(container1)`
->
+> // drawing tree in the container
 > `tree.draw({}, false);`
 
 
