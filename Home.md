@@ -31,19 +31,19 @@ basic tree without node values
 ### register:
 **content**
 customize node labels:
-`content: {
-        template: `<div style="width:80px; height:80px; background:grey; border-radius:85px"><img src="{{img}}" style="width:100%"/></div>`,
-        defaultValues: {
-          name: 'john doe',
-          phone: '+1 7278518017',
-          des: 'Developer',
-          email: 'john@default.com',
-          website: 'johndoedefault.xyz',
-          address: 'CXTS, INDIA',
-          img: 'http://via.placeholder.com/80x80',
-          t: (e) => 'id:',
-          id: (id) => id,
-        }
-      },`
+`content: {`
+        `template: `<div style="width:80px; height:80px; background:grey; border-radius:85px"><img src="{{img}}" style="width:100%"/></div>`,`
+        `defaultValues: {`
+          `name: 'john doe',`
+          `phone: '+1 7278518017',`
+          `des: 'Developer',`
+          `email: 'john@default.com',`
+          `website: 'johndoedefault.xyz',`
+          `address: 'CXTS, INDIA',`
+          `img: 'http://via.placeholder.com/80x80',`
+          `t: (e) => 'id:',`
+          `id: (id) => id,`
+        `}`
+      `},`
 **editable**
 set true to make editable tree
