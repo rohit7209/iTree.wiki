@@ -24,5 +24,7 @@ creates a basic tree of a root node (tree = {})
 ![basic root node](http://rohitsharma.xyz/itree/images/basic_root_node.png)
 
 basic tree without node values
-tree = {children:[{},{},{children:[{},{},{}]},{},{}]}
+> tree = { children: [{}, {}, { children: [{}, {}, {}] }, {}, {}]}
+
+![basic tree without node values](http://rohitsharma.xyz/itree/images/basic_tree_without_values.png)
 
