@@ -4,4 +4,4 @@
 `<script src="iTree.min.js"></script>`
 
 ## Usage:
-## basic
+### basic
