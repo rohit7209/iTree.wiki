@@ -19,5 +19,10 @@
 **short hand**
 > `new iTree(document.getElementById('container')).draw({}, false)`
 
-creates a basic tree of a root node
+creates a basic tree of a root node (tree = {})
+
 ![basic root node](http://rohitsharma.xyz/itree/images/basic_root_node.png)
+
+basic tree without node values
+tree = {children:[{},{},{children:[{},{},{}]},{},{}]}
+
