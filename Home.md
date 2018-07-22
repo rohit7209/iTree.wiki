@@ -28,8 +28,11 @@ basic tree without node values
 
 ![basic tree without node values](http://rohitsharma.xyz/itree/images/basic_tree_without_values.png)
 
+
 ### register:
+
 **content**
+
 customize node labels:
 `content: {`
         `template: `<div style="width:80px; height:80px; background:grey; border-radius:85px"><img src="{{img}}" style="width:100%"/></div>`,`
@@ -45,5 +48,6 @@ customize node labels:
           `id: (id) => id,`
         `}`
       `},`
+
 **editable**
 set true to make editable tree
